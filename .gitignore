@@ -1,0 +1,8 @@
+node_modules/
+dist/
+refs/
+.world-check/
+*.log
+*.mp4
+media/cinematic/
+media/draft/
