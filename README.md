@@ -33,7 +33,7 @@ reference photos of drops show wooden ones, and, after the first draft clips, a 
 pass on the crowd, clouds, trees, lawn, distance and train.
 
 It uses WebGPU where the browser has it and falls back to WebGL2 where it does not. It was built and
-measured on an RTX 4060. A loading screen stays up while the park is built: 13 to 17 seconds on a
+measured on an RTX 4060. A loading screen stays up while the park is built: 13 to 18 seconds on a
 first visit on that machine, most of it compiling shaders. Browsers hold sound until your first click
 or tap.
 
@@ -190,7 +190,7 @@ The check was my own: fixed views set beside the reference photos, not an indepe
 - The park is more saturated than the photographs, on purpose, and the high wide views are lower in
   contrast than them because of the haze.
 - The screams are synthesised and sound more like a choir than like people.
-- A first visit loads for 13 to 17 seconds, mostly while the shaders compile one after another.
+- A first visit loads for 13 to 18 seconds, mostly while the shaders compile one after another.
 - The drone camera sometimes brushes past palm fronds on the way home.
 - The WebGL2 fallback was tested only by hiding WebGPU in Chromium. Safari, Firefox and real phones
   are untested.
